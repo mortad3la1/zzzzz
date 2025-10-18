@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas que antojan</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff6b35, #f7c04a);
+            color: white;
+            text-align: center;
+            padding: 2em 1em;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3em;
+            margin-bottom: 0.3em;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-style: italic;
+            color: #fff8e1;
+            font-size: 1.2em;
+        }
+
+        nav {
+            background-color: #008037;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 14px 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            background-color: #f7c04a;
+            color: #008037;
+            transform: scale(1.1);
+        }
+
+        main {
+            background-color: white;
+            margin: 30px auto;
+            padding: 25px;
+            max-width: 900px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.15);
+        }
+
+        main h2 {
+            color: #ff6b35;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2em;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        main p { line-height: 1.7; text-align: justify; }
+
+        section {
+            margin: 60px auto;
+            max-width: 900px;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Degradados y colores por sección */
+        #carneasada { background: linear-gradient(135deg, #ffaf87, #ff6b35); color: white; }
+        #ribeye { background: linear-gradient(135deg, #ffda87, #ff8c42); color: #333; }
+        #coctel { background: linear-gradient(135deg, #87f7ff, #42d4ff); color: #333; }
+        #flan { background: linear-gradient(135deg, #ffe8a1, #f7c04a); color: #333; }
+
+        .imagen-receta {
+            width: 300px;
+            height: auto;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .imagen-receta:hover { transform: scale(1.05); }
+
+        section p { font-size: 1.1em; }
+
+        footer {
+            background-color: #2e2e2e;
+            color: #e0e0e0;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.95em;
+        }
+
+        footer span { color: #f7c04a; font-weight: bold; }
+        footer a { color: #f7c04a; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<header id="top">
+    <h1>Recetas que antojan</h1>
+    <p>Sabores, colores y tradiciones de México</p>
+</header>
+
+<nav>
+    <a href="#carneasada">Tacos de carne asada</a>
+    <a href="#ribeye">Tacos de Rib Eye</a>
+    <a href="#coctel">Coctel de camarón</a>
+    <a href="#flan">Flan</a>
+</nav>
+
+<main>
+    <h2>La riqueza de la gastronomía mexicana</h2>
+    <p>
+        La gastronomía mexicana es una de las más ricas, variadas y reconocidas del mundo. 
+        Se caracteriza por la combinación de ingredientes autóctonos prehispánicos —como el maíz, el frijol, el chile, 
+        el tomate y el cacao— con elementos traídos por los españoles durante la conquista, 
+        como el trigo, la carne, el arroz y los lácteos. Esta fusión dio origen a una cocina diversa, 
+        llena de sabores, colores y tradiciones que reflejan la identidad cultural de México.
+    </p>
+    <p>
+        Cada región del país posee platillos típicos que expresan su historia, clima y costumbres: 
+        desde los moles de Oaxaca y Puebla, los mariscos del Pacífico y el Golfo, 
+        hasta los tacos, tamales y antojitos que se disfrutan en todo el territorio. 
+        Además, la gastronomía mexicana fue reconocida por la UNESCO como 
+        <strong>Patrimonio Cultural Inmaterial de la Humanidad</strong> en 2010, 
+        destacando su valor no solo culinario, sino también social y ceremonial.
+    </p>
+</main>
+
+<section id="carneasada">
+    <h2>Tacos de carne asada</h2>
+    <img src="t1.jpg" alt="Tacos de carne asada" class="imagen-receta">
+    <p>Disfruta de los tradicionales tacos de carne asada llenos de sabor.</p>
+</section>
+
+<section id="ribeye">
+    <h2>Tacos de Rib Eye</h2>
+    <img src="t2.jpg" alt="Tacos de Rib Eye" class="imagen-receta">
+    <p>Deliciosos tacos preparados con jugoso Rib Eye.</p>
+</section>
+
+<section id="coctel">
+    <h2>Coctel de camarón</h2>
+    <img src="t3.jpg" alt="Coctel de camarón" class="imagen-receta">
+    <p>Refrescante coctel de camarón, ideal para cualquier ocasión.</p>
+</section>
+
+<section id="flan">
+    <h2>Flan de repostería</h2>
+    <img src="t4.jpg" alt="Flan de repostería" class="imagen-receta">
+    <p>El clásico flan de repostería mexicano, suave y cremoso.</p>
+</section>
+
+<footer>
+    <p><a href="#top">Volver al inicio</a></p>
+    <p>&copy; 2025 <span>Recetas que antojan</span> | Sabores de México para el mundo</p>
+</footer>
+
+</body>
+</html>
